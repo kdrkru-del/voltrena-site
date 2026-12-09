@@ -161,7 +161,7 @@ export default function LeadForm({
     // 1. Первичная фиксация в базе данных РФ через Lead Gateway (ч. 5 ст. 18 152-ФЗ РФ)
     const leadGatewayUrl = (process.env.NEXT_PUBLIC_LEAD_GATEWAY_URL && !process.env.NEXT_PUBLIC_LEAD_GATEWAY_URL.includes('localhost'))
       ? process.env.NEXT_PUBLIC_LEAD_GATEWAY_URL
-      : 'https://api.tehuchet24.ru/api/lead/voltrena';
+      : 'https://functions.yandexcloud.net/d4eu0m7rri5sbhsmhjfv';
     if (leadGatewayUrl) {
     try {
       const gwController = new AbortController();
